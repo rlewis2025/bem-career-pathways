@@ -1,0 +1,106 @@
+{
+  "program": "bem",
+  "programName": "Business & Enterprise Management",
+  "source": "MRE Entry-Level Roles & Skills Intelligence (27 October 2026)",
+  "sourceURL": "https://docs.google.com/document/d/1lJOsqR8vA87h49KnvtLWwyQbdhiqRd_2/edit",
+  "planAnchor": "job-search-plan",
+  "planSelect": "bemPlanTarget",
+  "roles": [
+    {
+      "id": "bem-1",
+      "title": "Marketing / Growth Intern",
+      "codes": "[J17]",
+      "hard": "Campaign metrics; Excel; audience segmentation; CRM; Google Analytics/Ads or Canva helpful.",
+      "soft": "Customer empathy; creative iteration; communication.",
+      "evidence": "Show campaign hypothesis, channel metrics and recommendation with ROI proxy.",
+      "eligibility": "Marketing projects, club events or student campaigns count as useful evidence; platform familiarity often preferred.",
+      "stage": "internship",
+      "builderKey": "marketing",
+      "planValue": "path-marketing"
+    },
+    {
+      "id": "bem-2",
+      "title": "Sales Development / Business Development Intern",
+      "codes": "[J18]",
+      "hard": "Prospecting; qualification; CRM; email/phone outreach; pipeline hygiene.",
+      "soft": "Resilience; active listening; coachability.",
+      "evidence": "Run a two-minute cold opening plus follow-up sequence for a specific buyer.",
+      "eligibility": "Salesforce sample emphasizes outreach and learning; sales work is helpful, not always a prerequisite.",
+      "stage": "internship",
+      "builderKey": "client",
+      "planValue": "path-client"
+    },
+    {
+      "id": "bem-3",
+      "title": "Business Operations / Process Improvement Intern",
+      "codes": "[J19]",
+      "hard": "Advanced Excel; process mapping; KPI reporting; Power BI; root-cause methods.",
+      "soft": "Ownership; questioning; collaboration.",
+      "evidence": "Before/after process map with root-cause, metrics and controls.",
+      "eligibility": "Inmar sample accepts relevant analytical and business coursework; Lean/ERP familiarity helpful.",
+      "stage": "internship",
+      "builderKey": "management",
+      "planValue": "path-management"
+    },
+    {
+      "id": "bem-4",
+      "title": "Project Management / Transformation Intern",
+      "codes": "[J20]",
+      "hard": "Gantt/sprints; RAID log; Jira; Excel; status reports; dependencies.",
+      "soft": "Organizing ambiguity; stakeholder updates; follow-through.",
+      "evidence": "Bring a project plan with risks, owners and recovery recommendation.",
+      "eligibility": "Demonstrated team-project coordination; Jira or project tools may be preferred.",
+      "stage": "internship",
+      "builderKey": "management",
+      "planValue": "path-management"
+    },
+    {
+      "id": "bem-5",
+      "title": "Marketing & Communications Rotational Analyst",
+      "codes": "[J21]",
+      "hard": "Campaign reporting; customer research; content performance; Excel/PowerPoint.",
+      "soft": "Accountability; influence; collaboration; business acumen.",
+      "evidence": "Show segmented audience plan and data-backed message iteration.",
+      "eligibility": "TIAA 2027 sample required bachelor degree and no experience; prior internship preferred; authorization gate.",
+      "stage": "full-time",
+      "builderKey": "marketing",
+      "planValue": "path-marketing"
+    },
+    {
+      "id": "bem-6",
+      "title": "Client Relationship / Customer Success Associate",
+      "codes": "[J22]",
+      "hard": "CRM/customer records; financial-product basics; account servicing; issue tracking.",
+      "soft": "Empathy; listening; explanation; reliability.",
+      "evidence": "Demonstrate a difficult-client response and accurate follow-up documentation.",
+      "eligibility": "Fidelity early-career role provides training; FINRA licensing can be part of some paths.",
+      "stage": "full-time",
+      "builderKey": "client",
+      "planValue": "path-client"
+    },
+    {
+      "id": "bem-7",
+      "title": "Commercial / Business Rotational Analyst",
+      "codes": "[J23]",
+      "hard": "Business planning; Excel; KPI trend analysis; commercial finance basics.",
+      "soft": "Learning agility; influence; mobility/relocation readiness.",
+      "evidence": "One project showing quantified process, revenue or customer improvement.",
+      "eligibility": "Avangrid 2027 rotation: bachelor or master accepted, specified timing and business-function fit.",
+      "stage": "full-time",
+      "builderKey": "management",
+      "planValue": "path-management"
+    },
+    {
+      "id": "bem-8",
+      "title": "Supply Chain / Procurement Analyst",
+      "codes": "[J24]",
+      "hard": "Demand/inventory basics; Excel; ERP/SAP; vendor/KPI analyses.",
+      "soft": "Negotiation prep; stakeholder coordination; rigor.",
+      "evidence": "Create supplier scorecard with service, cost and risk tradeoffs.",
+      "eligibility": "Schneider 2027 global supply chain program may require geographic mobility; relevant exposure helps.",
+      "stage": "full-time",
+      "builderKey": "management",
+      "planValue": "path-management"
+    }
+  ]
+}
