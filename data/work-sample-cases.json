@@ -1,0 +1,231 @@
+{
+  "program": "bem",
+  "status": "All cases and KPI records are illustrative, fictional and not live employer data",
+  "reviewed": "2026-11-30",
+  "cases": {
+    "bem-1": {
+      "problem": "Fictional case: Customer campaign produces clicks but few buyers.",
+      "deliverable": "Marketing funnel, segmentation and channel recommendation",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Lead conversion",
+          "unit": "%",
+          "direction": "up",
+          "target": 18,
+          "start": 7
+        },
+        {
+          "name": "Cost per lead",
+          "unit": "USD",
+          "direction": "down",
+          "target": 45,
+          "start": 95
+        },
+        {
+          "name": "Qualified reach",
+          "unit": "%",
+          "direction": "up",
+          "target": 90,
+          "start": 55
+        }
+      ]
+    },
+    "bem-2": {
+      "problem": "Fictional case: Sales team has weak CRM qualification records.",
+      "deliverable": "Pipeline scorecard and buyer outreach sequence",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Qualified leads",
+          "unit": "%",
+          "direction": "up",
+          "target": 90,
+          "start": 55
+        },
+        {
+          "name": "Response rate",
+          "unit": "%",
+          "direction": "up",
+          "target": 80,
+          "start": 55
+        },
+        {
+          "name": "CRM completeness",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 60
+        }
+      ]
+    },
+    "bem-3": {
+      "problem": "Fictional case: Distribution orders face repeated shipping delays.",
+      "deliverable": "Process map and root-cause improvement case",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Order lead time",
+          "unit": "days",
+          "direction": "down",
+          "target": 5,
+          "start": 13
+        },
+        {
+          "name": "Orders on time",
+          "unit": "%",
+          "direction": "up",
+          "target": 92,
+          "start": 65
+        },
+        {
+          "name": "Rework rate",
+          "unit": "%",
+          "direction": "down",
+          "target": 4,
+          "start": 15
+        }
+      ]
+    },
+    "bem-4": {
+      "problem": "Fictional case: Cross-functional project misses milestones.",
+      "deliverable": "Project charter, RACI and risk recovery update",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Milestones on time",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 68
+        },
+        {
+          "name": "Open risks",
+          "unit": "count",
+          "direction": "down",
+          "target": 1,
+          "start": 8
+        },
+        {
+          "name": "Updates on time",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 68
+        }
+      ]
+    },
+    "bem-5": {
+      "problem": "Fictional case: Marketing messages vary by customer segment.",
+      "deliverable": "Campaign A/B brief and customer decision memo",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Engagement rate",
+          "unit": "%",
+          "direction": "up",
+          "target": 18,
+          "start": 7
+        },
+        {
+          "name": "Qualified response",
+          "unit": "%",
+          "direction": "up",
+          "target": 18,
+          "start": 7
+        },
+        {
+          "name": "Reporting timeliness",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 68
+        }
+      ]
+    },
+    "bem-6": {
+      "problem": "Fictional case: Client-service complaints are poorly resolved.",
+      "deliverable": "Issue taxonomy and service recovery scorecard",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "First-contact resolution",
+          "unit": "%",
+          "direction": "up",
+          "target": 92,
+          "start": 65
+        },
+        {
+          "name": "Repeat contacts",
+          "unit": "%",
+          "direction": "down",
+          "target": 4,
+          "start": 15
+        },
+        {
+          "name": "CRM completeness",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 60
+        }
+      ]
+    },
+    "bem-7": {
+      "problem": "Fictional case: Rotational associate must coordinate three teams.",
+      "deliverable": "Cross-functional charter and management KPI brief",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Target attainment",
+          "unit": "%",
+          "direction": "up",
+          "target": 90,
+          "start": 55
+        },
+        {
+          "name": "Process cycle time",
+          "unit": "days",
+          "direction": "down",
+          "target": 5,
+          "start": 13
+        },
+        {
+          "name": "Action closure",
+          "unit": "%",
+          "direction": "up",
+          "target": 90,
+          "start": 55
+        }
+      ]
+    },
+    "bem-8": {
+      "problem": "Fictional case: Procurement team faces late deliveries and stockouts.",
+      "deliverable": "Supplier scorecard and sourcing trade-off recommendation",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Supplier on-time delivery",
+          "unit": "%",
+          "direction": "up",
+          "target": 92,
+          "start": 65
+        },
+        {
+          "name": "Stockout rate",
+          "unit": "%",
+          "direction": "down",
+          "target": 3,
+          "start": 14
+        },
+        {
+          "name": "Supplier quality",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 70
+        }
+      ]
+    }
+  }
+}
